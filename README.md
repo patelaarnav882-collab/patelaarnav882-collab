@@ -17,7 +17,6 @@
 
 * 📚 Book Management System (C)
 * 🏨 Hotel Management System (C++)
-* 💰 Expense Tracker (Upcoming)
 
 ---
 
