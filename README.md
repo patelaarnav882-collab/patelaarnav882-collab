@@ -7,8 +7,8 @@
 
 ## 🚀 Skills
 
-* C, C++ (OOP, File Handling)
-* Data Structures (Learning)
+* C, C++ (OOP, File Handling), Java
+* Data Structures and Algorithms 
 * Problem Solving
 
 ---
